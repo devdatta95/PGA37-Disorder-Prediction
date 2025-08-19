@@ -7,6 +7,8 @@ from config import *
 model = joblib.load(MODEL_PATH)
 scaler_model = joblib.load(SCALER_PATH)
 
+print("Hello")
+
 def return_prediction(model, scaler, data):
     """
     Convert input data to a NumPy array, scale it, and predict the sleep disorder.
